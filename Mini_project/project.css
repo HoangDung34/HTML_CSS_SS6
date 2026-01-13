@@ -1,0 +1,85 @@
+        .overall {
+            background-color: azure;
+        }
+
+        header {
+            text-align: center;
+            background-color: rgb(143, 255, 218);
+            color: darkcyan;
+        }
+
+        .toolbar {
+            text-align: center;
+            background-color: rgb(180, 205, 250);
+        }
+
+        .toolbar a{
+            text-decoration: none;
+        }
+
+        .toolbar a:hover{
+            background-color: blue;
+            color: white;
+            padding: 5px 10px;
+        }
+
+        .toolbar span {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .toolbar span:hover {
+            display: inline-block;
+        }
+
+        .images {
+            text-align: center;
+        }
+
+        .body {
+            background-color: white;
+        }
+
+        .introduction {
+            color: cadetblue;
+        }
+
+        .foot {
+            background-color: white;
+        }
+
+        .service {
+            color: cadetblue;
+        }
+
+        .service-list {
+            display: block;
+        }
+
+        .one:hover {
+            background-color: rgba(0, 255, 255, 0.927);
+        }
+
+        .two:hover {
+            background-color: rgba(0, 255, 255, 0.927);
+        }
+
+        .three:hover {
+            background-color: rgba(0, 255, 255, 0.927);
+        }
+
+        .end {
+            text-align: center;
+            background-color: aqua;
+        }
+
+        .intro {
+            color: black;
+
+            .endness {
+                color: black;
+            }
+
+            .a {
+                text-decoration: none;
+            }
